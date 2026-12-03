@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment Introduction</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="logo">Course Code: <span>DFK 20013</span></div>
+      <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+    </nav>
+
+    <!-- Main Intro / Hero Section -->
+    <main class="hero-container">
+      <div class="hero-content">
+        <h1 id="project-title">Web Design & Development Project</h1>
+        <p class="description">
+          Welcome to our interactive web application. This project demonstrates
+          modern front-end development principles, responsive layouts, and
+          dynamic user interactions.
+        </p>
+
+        <!-- Student / Submission Details Card -->
+        <div class="info-card">
+          <p><strong>Prepared By:</strong> NOR NUFAIL MUA'DZ BIN NORAMIN</p>
+          <p><strong>Student ID:</strong> 21DIT26F1276</p>
+          <p><strong>Lecturer:</strong> SITI HAJAR BINTI MOHAMADON</p>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="button-group">
+          <button id="start-btn" class="primary-btn">Explore Project →</button>
+          <button id="details-btn" class="secondary-btn">
+            Project Objectives
+          </button>
+        </div>
+      </div>
+
+      <!-- Photo Showcase -->
+      <div class="hero-image">
+        <!-- Replace 'images/hero-banner.jpg' with your actual photo path -->
+        <img
+          src="image.png.jpg"
+          alt="Assignment Cover Photo"
+          id="cover-photo"
+        />
+        <div class="photo-caption">Figure 1: Project Overview Preview</div>
+      </div>
+    </main>
+
+    <!-- Hidden Modal for Objectives -->
+    <div id="objectives-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">×</span>
+        <h2>Project Objectives</h2>
+        <ul>
+          <li>Build a clean, user-friendly interface using semantic HTML5.</li>
+          <li>Style responsive layouts using modern CSS Flexbox and Grid.</li>
+          <li>
+            Implement interactive DOM manipulation with vanilla JavaScript.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
